@@ -1,0 +1,62 @@
+/* Turbo Guard recommendation notice (dismissible, local only). */
+.notice.wpturbo-tg-notice {
+	position: relative;
+	display: flex;
+	gap: 14px;
+	align-items: flex-start;
+	padding: 14px 44px 14px 16px;
+	border-left-color: #2563eb;
+}
+
+.wpturbo-tg-notice__icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 38px;
+	width: 38px;
+	height: 38px;
+	border-radius: 10px;
+	background: #eff6ff;
+	color: #2563eb;
+}
+
+.wpturbo-tg-notice__body { flex: 1 1 auto; min-width: 0; }
+
+.wpturbo-tg-notice__title {
+	display: block;
+	margin: 2px 0 4px;
+	color: #0f172a;
+	font-size: 14px;
+}
+
+.notice.wpturbo-tg-notice p.wpturbo-tg-notice__text {
+	margin: 0 0 10px;
+	padding: 0;
+	color: #475569;
+	max-width: 760px;
+}
+
+.notice.wpturbo-tg-notice p.wpturbo-tg-notice__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+}
+
+.wpturbo-tg-notice__dismiss {
+	position: absolute;
+	top: 8px;
+	right: 10px;
+	width: 26px;
+	height: 26px;
+	color: #787c82;
+	font-size: 20px;
+	line-height: 26px;
+	text-align: center;
+	text-decoration: none;
+	border-radius: 4px;
+}
+
+.wpturbo-tg-notice__dismiss:hover,
+.wpturbo-tg-notice__dismiss:focus { color: #d63638; background: #f6f7f7; }
